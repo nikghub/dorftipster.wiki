@@ -59,7 +59,7 @@ When the next tile definition is specified and the "Compute" button has been pre
 
 The candidate is highlighted with a black border, followed by a color that indicates the side placement towards each of the opposing tiles.
 
-In the example, candidates are computed for a tile that contains the side sequence `GREEN`, `WOODS`, `WOODS`, `GREEN`, `HOUSE, `HOUSE` and a center of `GREEN`.
+In the example, candidates are computed for a tile that contains the side sequence `GREEN`, `WOODS`, `WOODS`, `GREEN`, `HOUSE`, `HOUSE` and a center of `GREEN`.
 
 The session map will show all positions where the candidate may be placed. For each of these positions, we show the rating of the best orientation of the candidate tile. The rating as well as the candidate border allow to quickly see, whether the candidate allows a perfect match or not (teal: perfect, orange: imperfect).
 
