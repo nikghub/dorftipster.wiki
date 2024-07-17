@@ -4,4 +4,4 @@ Welcome to the **Dorftipster** Wiki!
 
 It considers groups automatically, allows to watch specific coordinates (e.g. when they are important for a quest), gives a lot of useful information and supports you in making decisions about when to accept imperfect placements. It also comes with an easy to use user interface and may display the landscapes as well as a visualization of the tile placements (perfect, imperfect, perfectly closed). 
 
-Please refer to the [How to](../How-to) page for a detailed description of how to use the tile placement helper.
+Please refer to the [How to](How-to) page for a detailed description of how to use the tile placement helper.
