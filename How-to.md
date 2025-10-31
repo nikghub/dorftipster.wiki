@@ -229,6 +229,12 @@ Here the number of tiles seen that would match perfectly is 2, as there were two
 
 Therefore, the more known sides there are, the more specific the information will be.
 
+**Show only perfect matches**
+(i) added with release 1.1
+
+When the checkbox is checked, the list will only be filled with candidates that have only perfect side placements.
+This is especially useful when aiming for only perfect placements.
+
 **Toggle**
 
 The "Toggle" button is enabled, when currently not displaying any candidates.
